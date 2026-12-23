@@ -7,14 +7,14 @@
   font-size: 56px;
   line-height: 1.07143;
   letter-spacing: 0.02em;
-  color: #ffffff;
+  color: #fff;
 }
 
 .hero-action {
   font-weight: 500;
   line-height: 1.5;
   letter-spacing: 0.04em;
-  color: #ffffff;
+  color: #fff;
   background-color: #4d5ae5;
   cursor: pointer;
 }
